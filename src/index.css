@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+/**
+ * Design system tokens — Tailwind v4 @theme
+ * See docs/DESIGN_SYSTEM.md for full spec.
+ */
+@theme {
+  /* Colors */
+  --color-bg-primary: #f5f6f7;
+  --color-bg-card: #ffffff;
+  --color-accent: #c6ff3f;
+  --color-heading: #111111;
+  --color-text-secondary: #6b6b6b;
+  --color-text-muted: #9ca3af;
+  --color-bg-white: #E5ECEC;
+
+  /* Radius */
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --radius-card: 24px;
+
+  /* Shadows */
+  --shadow-soft-1: 0 4px 12px rgba(0, 0, 0, 0.05);
+  --shadow-soft-2: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+  /* Font */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+body {
+  background-color: var(--color-bg-primary);
+  font-family: var(--font-sans);
+}
+
+.header {
+  @apply bg-[var(--color-bg-white)] py-2 px-4 m-4 rounded-full;
+
+  div {
+    @apply flex items-center justify-between;
+  }
+
+
+  .header-logo {
+    @apply text-2xl font-bold;
+  }
+
+  .search-bar {
+    @apply flex items-center justify-center bg-[var(--color-bg-card)] rounded-full;
+
+    input {
+      @apply rounded-full p-3 placeholder:text-black focus:border-none;
+    }
+
+    button {
+      @apply bg-[var(--color-heading)] text-[var(--color-bg-card)] border-none cursor-pointer rounded-full w-10 h-10;
+    }
+  }
+
+  .header-actions {
+    @apply flex items-center justify-center;
+  }
+}
