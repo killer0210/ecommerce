@@ -14,9 +14,9 @@ const Header = () => {
                     </div>
                 </div>
                 <div className='header-actions'>
-                    <button>Cart</button>
-                    <button>Wishlist</button>
-                    <button>Profile</button>
+                    <button className='cart-button'><i class="fa-solid fa-bag-shopping"></i></button>
+                    <button className='wishlist-button'><i class="fa-solid fa-heart"></i></button>
+                    <button className='profile-button'><span>Profile</span> <i class="fa-solid fa-user"></i></button>
                 </div>
             </div>
         </header>

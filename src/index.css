@@ -34,8 +34,7 @@ body {
 }
 
 .header {
-  @apply bg-[var(--color-bg-white)] py-2 px-4 m-4 rounded-full;
-
+  @apply bg-[var(--color-bg-white)] py-2 px-4 m-4 rounded-full  mx-auto container;
   div {
     @apply flex items-center justify-between;
   }
@@ -46,10 +45,13 @@ body {
   }
 
   .search-bar {
-    @apply flex items-center justify-center bg-[var(--color-bg-card)] rounded-full;
+    @apply flex items-center justify-center bg-[var(--color-bg-card)] rounded-full ml-2 md:ml-4 px-2;
 
     input {
-      @apply rounded-full p-3 placeholder:text-black focus:border-none;
+      @apply rounded-full p-3 placeholder:text-black placeholder:text-sm placeholder:font-semibold;
+      border: none !important;
+      outline: none !important;
+      box-shadow: none !important;
     }
 
     button {
@@ -58,6 +60,25 @@ body {
   }
 
   .header-actions {
-    @apply flex items-center justify-center;
+    @apply flex items-center justify-center gap-2;
+
+    .cart-button, .wishlist-button {
+      @apply bg-[var(--color-bg-card)] rounded-full w-12 h-12;
+    }
+    .wishlist-button {
+      @apply text-red-500;
+    }
+
+    .profile-button {
+      @apply flex items-center justify-center gap-2 bg-[var(--color-bg-card)] rounded-full w-auto px-4 h-12;
+
+      span {
+        @apply text-sm font-semibold w-[7ch] truncate; /* 7 characters truncate -> overflow hidden text-ellipsis whitespace-nowrap */
+      }
+      i{
+        @apply border border-gray-300 p-2 rounded-full;
+      }
+    }
   }
+  
 }
